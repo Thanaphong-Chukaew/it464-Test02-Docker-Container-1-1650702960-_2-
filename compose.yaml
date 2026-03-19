@@ -80,4 +80,4 @@ file: ./shift/my-nginx.conf # (5.2) เติมชื่อโฟลเดอ�
 
 secrets:
   db_root_pass:
-file: secrets/db-root-pass # (5.3) เติมชื่อโฟลเดอร์และไฟล์ที่เก็บรหัสผ่านของฐานข้อมูล
+file: secrets/db-root_pass # (5.3) เติมชื่อโฟลเดอร์และไฟล์ที่เก็บรหัสผ่านของฐานข้อมูล
